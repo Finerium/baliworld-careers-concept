@@ -1,0 +1,5 @@
+variasi-*.html
+.playwright-mcp/
+_*.html
+.vercel
+.DS_Store

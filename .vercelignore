@@ -1,0 +1,6 @@
+variasi-*.html
+.playwright-mcp
+_*.html
+README.md
+.gitignore
+.DS_Store

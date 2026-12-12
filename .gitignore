@@ -3,3 +3,4 @@ variasi-*.html
 _*.html
 .vercel
 .DS_Store
+.env*
